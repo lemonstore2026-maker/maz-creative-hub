@@ -1,1 +1,1 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","rewrites":[{"source":"/maz-creative-hub/:path*","destination":"/:path*"},{"destination":"/index.html","source":"/(.*)"}]}
+{"$schema":"https://openapi.vercel.sh/vercel.json","rewrites":[{"destination":"/:path*","source":"/maz-creative-hub/:path*"},{"destination":"/index.html","source":"/(.*)"}]}
